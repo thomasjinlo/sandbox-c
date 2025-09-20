@@ -1,0 +1,3 @@
+/home/functionator/code/sandbox-c/projects/echo/build/CMakeFiles/server.dir
+/home/functionator/code/sandbox-c/projects/echo/build/CMakeFiles/edit_cache.dir
+/home/functionator/code/sandbox-c/projects/echo/build/CMakeFiles/rebuild_cache.dir
